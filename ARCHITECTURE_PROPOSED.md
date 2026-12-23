@@ -394,18 +394,39 @@ timeline
 ## Success Metrics - Before & After
 
 ```mermaid
-xychart-beta
-    title Code Quality Improvements
-    x-axis [LOC, Duplication, Functions, Coverage, Tests, Mocking]
-    y-axis "Metric Value" 0 --> 2000
+%%{init: {'theme': 'base', 'themeVariables': { 'primaryColor':'#ff9999', 'secondaryColor':'#99ff99'}}}%%
+graph LR
+    subgraph Metrics["📊 Code Quality Improvements"]
+        LOC["LOC<br/>1867 → 1500"]
+        DUP["Duplication<br/>200+ → <20"]
+        FUNC["Functions<br/>493 → <100"]
+        COV["Coverage<br/>5% → 100%"]
+        TEST["Tests<br/>2 → 165"]
+        MOCK["Mocking<br/>0% → 100%"]
+    end
     
-    line [1867, 200, 493, 50, 2, 0]
-    line [1500, 20, 100, 1000, 165, 100]
-    
-    legend
-        "Current (Procedural)"
-        "Proposed (OOP)"
+    style LOC fill:#ffcccc
+    style DUP fill:#ffcccc
+    style FUNC fill:#ffcccc
+    style COV fill:#ccffcc
+    style TEST fill:#ccffcc
+    style MOCK fill:#ccffcc
 ```
+
+**Detailed Comparison:**
+
+| Metric | Current | Proposed | Improvement |
+|--------|---------|----------|------------|
+| **Lines of Code** | 1,867 | 1,500-1,600 | -300 LOC (-16%) |
+| **Duplication** | 200+ LOC | <20 LOC | -90% |
+| **Largest Function** | 493 lines | <100 lines | -80% |
+| **Test Coverage** | 5% | 100% | +1900% |
+| **Test Count** | 2 | 135-165 | +6700% |
+| **Mocking Support** | 0% | 100% | Full support |
+| **Classes** | 0 | 15+ | Complete OOP |
+| **Code Quality** | Low | High | ✅ Excellent |
+| **Maintainability** | Difficult | Clear | ✅ Easy |
+| **Testability** | Impossible | Full DI | ✅ Complete |
 
 ## Key Benefits Summary
 
